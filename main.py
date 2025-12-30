@@ -1,4 +1,12 @@
+from inventory import InventoryLoader
+from vending_machine import VendingMachine
+from vending_machine_cli import VendingMachineCLI
+
 def main():
+
+    inventory = InventoryLoader.load_inventory("vendingmachine.csv")
+    machine = VendingMachine(inventory)
+    cli = VendingMachineCLI(machine)
 
     while True:
         print("\n(1) Display Vending Machine Items")
@@ -9,7 +17,7 @@ def main():
 
         if choice == "1":
             # display_items()
-            print("displaying items...")
+            cli.display_items()
         elif choice == "2":
             # purchase_menu()
             print("displaying purchase menu...")
