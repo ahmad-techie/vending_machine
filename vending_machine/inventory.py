@@ -1,4 +1,4 @@
-from product import Product
+from vending_machine.product import Product
 
 class InventoryLoader:
     @staticmethod

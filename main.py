@@ -1,6 +1,6 @@
-from inventory import InventoryLoader
-from vending_machine import VendingMachine
-from vending_machine_cli import VendingMachineCLI
+from vending_machine.inventory import InventoryLoader
+from vending_machine.vending_machine import VendingMachine
+from vending_machine.vending_machine_cli import VendingMachineCLI
 
 def main():
 
