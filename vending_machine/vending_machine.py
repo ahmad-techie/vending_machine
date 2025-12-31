@@ -1,10 +1,14 @@
-from logger import TransactionLogger
-from change_calculator import ChangeCalculator
+from vending_machine.logger import TransactionLogger
+from vending_machine.change_calculator import ChangeCalculator
 
 class VendingMachine:
     def __init__(self, inventory):
         self.inventory = inventory
         self.balance = 0.0
+        self.sales = {}
+        for product in inventory.values():
+            self.sales[product.name] = 0
+
 
     def feed_money(self, amount):
         if amount <= 0 or amount % 1 != 0:

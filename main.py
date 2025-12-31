@@ -20,7 +20,7 @@ def main():
             cli.display_items()
         elif choice == "2":
             # purchase_menu()
-            print("displaying purchase menu...")
+            cli.purchase_menu()
         elif choice == "3":
             print("Thank you!")
             break
